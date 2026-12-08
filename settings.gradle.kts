@@ -4,7 +4,7 @@ rootProject.name = "marp-intellij"
 
 pluginManagement {
     plugins {
-        id("org.jetbrains.kotlin.jvm") version "2.4.21"
+        id("org.jetbrains.kotlin.jvm") version "2.5.0"
         id("org.jetbrains.changelog") version "2.5.0"
         id("org.jetbrains.kotlinx.kover") version "0.9.11"
     }
@@ -15,15 +15,15 @@ pluginManagement {
 buildscript {
     dependencies {
         constraints {
-            classpath("com.fasterxml.jackson.core:jackson-databind:2.22.3")
-            classpath("org.jsoup:jsoup:1.23.2")
+            classpath("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+            classpath("org.jsoup:jsoup:1.24.1")
         }
     }
 }
 
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-    id("org.jetbrains.intellij.platform.settings") version "2.19.0"
+    id("org.jetbrains.intellij.platform.settings") version "2.20.1"
 }
 
 @Suppress("UnstableApiUsage")
